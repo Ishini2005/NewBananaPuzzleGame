@@ -1,0 +1,2 @@
+// No module-info required for this project.
+// Compile with standard classpath as described in README.
